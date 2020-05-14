@@ -23,6 +23,11 @@ You can run it by calling it from your shell:
 kadok.exe -t <bot-token> (-p <properties-file>)
 ~~~
 
+Available options:
+
+ - -t \<bot-token\> : **required**, bot's token to access discord's api
+ - -p \<properties-file\> : optionnal, bot's properties file, by default "./properties.yaml"
+
 ## Using Docker
 
 > Soon to come !
