@@ -1,1 +1,0 @@
-TO DO: How to configure
